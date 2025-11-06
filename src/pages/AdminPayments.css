@@ -1,0 +1,69 @@
+.admin-payments-content {
+  margin-left: 220px;
+  min-height: 100vh;
+  background: #faf8fc;
+}
+
+.admin-main-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 18px #f2efe8;
+  padding: 32px 32px 36px 32px;
+  margin: 32px 30px 36px 0;
+  min-height: 80vh;
+}
+
+.admin-payments-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 22px;
+}
+.admin-payments-table-wrap {
+  margin-top: 12px;
+  width: 100%;
+  overflow-x: auto;
+}
+.admin-payments-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 11px;
+  box-shadow: 0 2px 12px #f2efe8;
+  overflow: hidden;
+}
+.admin-payments-table th, .admin-payments-table td {
+  padding: 11px 13px;
+  border-bottom: 1px solid #f7e8d2;
+  text-align: left;
+}
+.admin-payments-table th {
+  background: #fff5ea;
+  color: #f57c22;
+  font-weight: 600;
+}
+.admin-payments-pagination {
+  display: flex;
+  gap: 7px;
+  margin: 16px 0;
+  justify-content: flex-end;
+}
+.admin-payments-pagination button {
+  border: none;
+  background: #fff5ea;
+  border-radius: 6px;
+  color: #f57c22;
+  font-weight: 500;
+  padding: 3px 10px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.admin-payments-pagination .active,
+.admin-payments-pagination button:hover {
+  background: #f57c22;
+  color: #fff;
+}
+.admin-payments-msg {
+  color: #f57c22;
+  font-size: 1.02rem;
+  margin-bottom: 10px;
+}

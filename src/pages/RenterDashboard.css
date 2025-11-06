@@ -1,0 +1,53 @@
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f6f7fc;
+  }
+  
+  .renter-dashboard-root {
+    flex: 1;
+    padding: 36px 48px 30px 36px;
+    min-width: 0;
+    /* Add margin-left to account for sidebar width */
+    margin-left: 220px; /* Or your actual sidebar width */
+    box-sizing: border-box;
+  }
+  
+  .renter-dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+  }
+  
+  .renter-add-btn {
+    background: #3d50df;
+    color: #fff;
+    font-size: 1.08rem;
+    padding: 9px 24px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .renter-add-btn:hover {
+    background: #2136a7;
+  }
+  
+  .renter-vehicle-list {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+  }
+  
+  .renter-dashboard-loading,
+  .renter-dashboard-error,
+  .renter-dashboard-empty {
+    font-size: 1.1rem;
+    color: #a4a7b5;
+    margin-top: 60px;
+    text-align: center;
+  }

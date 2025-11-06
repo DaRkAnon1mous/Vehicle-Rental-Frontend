@@ -1,0 +1,54 @@
+.admin-sidenav {
+  width: 220px;
+  min-width: 220px;
+  background: #fff;
+  box-shadow: 1px 0 8px #eee;
+  height: 100vh;
+  position: fixed;
+  left: 0; top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  z-index: 12;
+  padding-top: 26px;
+}
+.admin-sidenav-logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #f57c22;
+  margin-bottom: 12px;
+  letter-spacing: 1.5px;
+}
+.admin-sidenav-adminname {
+  font-size: 1.01rem;
+  font-weight: 500;
+  color: #5d5d5d;
+  margin-bottom: 24px;
+  text-align: center;
+}
+.admin-sidenav-list {
+  list-style: none;
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+.admin-sidenav-list li {
+  cursor: pointer;
+  padding: 13px 0 13px 18px;
+  font-size: 1rem;
+  color: #6d6d6d;
+  border-left: 4px solid transparent;
+  transition: background 0.18s, border-left 0.18s, color 0.18s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.admin-sidenav-list li.active,
+.admin-sidenav-list li:hover {
+  background: #fff5ea;
+  color: #f57c22;
+  border-left: 4px solid #f57c22;
+}
+.admin-sidenav-icon {
+  font-size: 1.12rem;
+}

@@ -1,0 +1,195 @@
+.admin-bookings-content {
+  margin-left: 220px;
+  min-height: 100vh;
+  background: #faf8fc;
+}
+
+.admin-main-card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 18px #f2efe8;
+  padding: 32px 32px 36px 32px;
+  margin: 32px 30px 36px 0;
+  min-height: 80vh;
+}
+
+.admin-bookings-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 22px;
+}
+.admin-bookings-tabs {
+  display: flex;
+  gap: 14px;
+  margin-left: 18px;
+}
+.admin-bookings-tabs button {
+  background: none;
+  border: none;
+  font-size: 1.05rem;
+  color: #e09a4a;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  padding: 4px 0;
+  transition: color 0.2s, border-bottom 0.2s;
+}
+.admin-bookings-tabs .active {
+  color: #f57c22;
+  border-bottom: 2.5px solid #f57c22;
+  font-weight: bold;
+}
+.admin-bookings-datefilter {
+  margin-left: auto;
+  border: 1px solid #ffe2bb;
+  border-radius: 7px;
+  background: #fff5ea;
+  color: #f57c22;
+  padding: 6px 14px;
+  font-size: 1.01rem;
+  font-weight: 500;
+}
+.admin-bookings-table-wrap {
+  margin-top: 12px;
+  width: 100%;
+  overflow-x: auto;
+}
+.admin-bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 11px;
+  box-shadow: 0 2px 12px #f2efe8;
+  overflow: hidden;
+}
+.admin-bookings-table th, .admin-bookings-table td {
+  padding: 11px 13px;
+  border-bottom: 1px solid #f7e8d2;
+  text-align: left;
+}
+.admin-bookings-table th {
+  background: #fff5ea;
+  color: #f57c22;
+  font-weight: 600;
+}
+.admin-bookings-view-btn {
+  padding: 5px 13px;
+  border: none;
+  border-radius: 7px;
+  background: #fff5ea;
+  color: #f57c22;
+  font-weight: 500;
+  font-size: 0.97rem;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.admin-bookings-view-btn:hover {
+  background: #f57c22;
+  color: #fff;
+}
+.admin-bookings-status {
+  border-radius: 8px;
+  padding: 4px 10px;
+  font-weight: 600;
+  color: #fff;
+  font-size: 0.99rem;
+  background: #bfc3d2;
+  display: inline-block;
+}
+.admin-bookings-status.pending {
+  background: #f7b731;
+}
+.admin-bookings-status.confirmed {
+  background: #4fd18b;
+}
+.admin-bookings-status.cancelled, .admin-bookings-status.failed {
+  background: #e74c3c;
+}
+.admin-bookings-msg {
+  color: #f57c22;
+  font-size: 1.02rem;
+  margin-bottom: 10px;
+}
+.admin-bookings-pagination {
+  display: flex;
+  gap: 7px;
+  margin: 16px 0;
+  justify-content: flex-end;
+}
+.admin-bookings-pagination button {
+  border: none;
+  background: #fff5ea;
+  border-radius: 6px;
+  color: #f57c22;
+  font-weight: 500;
+  padding: 3px 10px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.admin-bookings-pagination .active,
+.admin-bookings-pagination button:hover {
+  background: #f57c22;
+  color: #fff;
+}
+/* View image modal */
+.admin-bookings-img-modal-backdrop {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(30,30,30,0.22);
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.admin-bookings-img-modal {
+  background: #fff;
+  border-radius: 13px;
+  padding: 22px 28px 20px 28px;
+  min-width: 320px;
+  box-shadow: 0 2px 14px #eee;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+.admin-bookings-img-modal-head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.11rem;
+  font-weight: 600;
+  color: #f57c22;
+  margin-bottom: 10px;
+}
+.admin-bookings-img-modal-close {
+  border: none;
+  background: none;
+  font-size: 2rem;
+  color: #e74c3c;
+  cursor: pointer;
+  line-height: 1;
+}
+.admin-bookings-img-modal img {
+  max-width: 420px;
+  max-height: 60vh;
+  border-radius: 10px;
+  border: 1px solid #f7e8d2;
+}
+.admin-bookings-cancel-btn, .admin-bookings-confirm-btn {
+  padding: 5px 13px;
+  border: none;
+  border-radius: 7px;
+  margin-right: 6px;
+  background: #fff5ea;
+  color: #f57c22;
+  font-weight: 500;
+  font-size: 0.97rem;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.admin-bookings-cancel-btn:hover, .admin-bookings-confirm-btn:hover {
+  background: #f57c22;
+  color: #fff;
+}

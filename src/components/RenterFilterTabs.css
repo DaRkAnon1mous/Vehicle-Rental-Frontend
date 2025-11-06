@@ -1,0 +1,23 @@
+.vehicle-filter-tabs {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 18px;
+    margin-top: 6px;
+  }
+  
+  .tab-btn {
+    background: none;
+    border: none;
+    font-size: 1.1rem;
+    color: #a4a7b5;
+    cursor: pointer;
+    padding: 6px 0;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s, border-bottom 0.2s;
+  }
+  
+  .tab-btn.active {
+    color: #3d50df;
+    border-bottom: 2.5px solid #3d50df;
+    font-weight: bold;
+  }

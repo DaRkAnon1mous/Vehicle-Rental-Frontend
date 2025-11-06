@@ -1,0 +1,74 @@
+.rental-list-root {
+    background: #f8f8fe;
+    border-radius: 8px;
+    padding: 18px 14px;
+    margin-top: 14px;
+}
+
+.rental-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.rental-add-btn {
+    background: #ab13e5;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 6px 18px;
+    font-size: 0.96rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.13s;
+}
+
+.rental-add-btn:hover {
+    background: #7a0bb2;
+}
+
+.rental-list-loading,
+.rental-list-empty {
+    font-size: 1rem;
+    color: #888;
+    margin: 10px 0 0 0;
+}
+
+.rental-list-table {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.rental-table-header,
+.rental-table-row {
+    display: flex;
+    gap: 18px;
+    font-size: 0.98rem;
+    padding: 2px 0;
+}
+
+.rental-table-header {
+    font-weight: bold;
+    color: #3b49fa;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 4px;
+}
+
+.rental-status-pending {
+    color: #faad14;
+    font-weight: 600;
+}
+
+.rental-status-confirmed {
+    color: #2dce89;
+    font-weight: 600;
+}
+
+.rental-status-cancelled {
+    color: #d80021;
+    font-weight: 600;
+}
+
+.rental-status-completed {
+    color: #3b49fa;
+    font-weight: 600; }

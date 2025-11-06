@@ -1,0 +1,57 @@
+.add-admin-modal-backdrop {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(30,30,30,0.25);
+    z-index: 999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .add-admin-modal-content {
+    background: #fff;
+    border-radius: 13px;
+    padding: 32px 38px;
+    min-width: 320px;
+    box-shadow: 0 2px 14px #eee;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .add-admin-modal-content h3 {
+    margin-bottom: 20px;
+    color: #f57c22;
+  }
+  .add-admin-modal-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+  }
+  .add-admin-modal-content input {
+    padding: 9px 10px;
+    border-radius: 7px;
+    border: 1px solid #e3e3e3;
+    font-size: 1rem;
+  }
+  .add-admin-modal-content button[type="submit"] {
+    background: #f57c22;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 0;
+    font-size: 1.07rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .add-admin-modal-content .cancel-btn {
+    background: none;
+    border: none;
+    color: #888;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  .add-admin-msg {
+    margin-top: 12px;
+    color: #f57c22;
+    font-weight: 500;
+  }

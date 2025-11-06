@@ -1,0 +1,26 @@
+.booking-summary {
+    background: #fff;
+    border-radius: 11px;
+    box-shadow: 0 2px 8px #dde2ef33;
+    border: 1.5px solid #e0e4ee;
+    padding: 22px 20px;
+    margin-top: 15px;
+    min-width: 260px;
+  }
+  .booking-summary h4 {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    color: #2b4a8b;
+  }
+  .booking-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .booking-summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 1.12em;
+    margin-top: 16px;
+  }

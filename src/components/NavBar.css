@@ -1,0 +1,103 @@
+.vr-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(59,73,250,0.06);
+    min-height: 88px;
+    z-index: 100;
+    position: sticky;
+    top: 0;
+  }
+  .vr-navbar-left {
+    display: flex;
+    align-items: center;
+  }
+  .vr-navbar-logo {
+    height: 74px;
+    width: auto;
+    user-select: none;
+    pointer-events: none;
+    margin-right: 16px;
+  }
+  .vr-navbar-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    padding: 0; margin: 0;
+    gap: 1.3rem;
+  }
+  .vr-navbar-links li {
+    position: relative;
+  }
+  .vr-navbar-links a,
+  .vr-navbar-links button {
+    font-size: 1.09rem;
+    background: none;
+    border: none;
+    color: #233263;
+    font-weight: 500;
+    padding: 0.4em 0.9em;
+    text-decoration: none;
+    border-radius: 7px;
+    transition: background 0.11s, color 0.11s;
+    cursor: pointer;
+  }
+  .vr-navbar-links a.active,
+  .vr-navbar-links .active {
+    color: #3b49fa;
+    background: #f4f7ff;
+    border-bottom: 2.5px solid #3b49fa;
+  }
+  .vr-navbar-lang {
+    position: relative;
+  }
+  .vr-navbar-lang-btn {
+    cursor: pointer;
+  }
+  .vr-navbar-lang-dropdown {
+    position: absolute;
+    left: 0;
+    top: 2.5em;
+    background: #fff;
+    border: 1px solid #e6eaf5;
+    border-radius: 7px;
+    box-shadow: 0 3px 16px rgba(59,73,250,0.07);
+    min-width: 120px;
+    z-index: 99;
+  }
+  .vr-navbar-lang-item {
+    padding: 0.7em 1.1em;
+    cursor: pointer;
+    color: #233263;
+    transition: background 0.13s;
+  }
+  .vr-navbar-lang-item:hover,
+  .vr-navbar-lang-item.selected {
+    background: #f4f7ff;
+    color: #3b49fa;
+  }
+  .vr-navbar-profile {
+    display: flex;
+    align-items: center;
+    padding: 0.21em 0.7em;
+    font-size: 1.21em;
+  }
+  .vr-navbar-login-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    background: linear-gradient(90deg, #3b49fa 0%, #6db6fc 100%);
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 18px;
+    padding: 0.43em 1.1em;
+    font-size: 1.04rem;
+    cursor: pointer;
+    transition: background 0.18s;
+  }
+  .vr-navbar-login-btn:hover {
+    background: linear-gradient(90deg, #2e31d3 0%, #5e98fa 100%);
+  }

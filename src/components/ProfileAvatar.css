@@ -1,0 +1,38 @@
+.profile-pic-circle {
+    width: 82px;
+    height: 82px;
+    background: linear-gradient(135deg, #3b49fa 0%, #6db6fc 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: #fff;
+    box-shadow: 0 2px 18px 0 rgba(59, 73, 250, 0.12);
+    font-weight: bold;
+    border: 4px solid #fff;
+    position: relative;
+  }
+  .profile-pic-large {
+    width: 120px;
+    height: 120px;
+    font-size: 3.5rem;
+  }
+  .profile-plus-btn {
+    position: absolute;
+    bottom: 6px;
+    right: 6px;
+    width: 32px;
+    height: 32px;
+    background: #6db6fc;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    cursor: pointer;
+    border: 2px solid #fff;
+    z-index: 2;
+    box-shadow: 0 2px 8px rgba(59, 73, 250, 0.17);
+  }

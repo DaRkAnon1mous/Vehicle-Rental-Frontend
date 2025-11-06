@@ -1,0 +1,127 @@
+.admin-vehicles-content {
+  margin-left: 220px; /* This matches your sidebar width! */
+  padding: 0 36px 36px 0;
+  /* Optionally add overflow-x: auto; if you have wide tables */
+}
+
+.admin-vehicles-header {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-bottom: 22px;
+}
+
+.admin-vehicles-tabs {
+  display: flex;
+  gap: 18px;
+  margin-left: 20px;
+}
+.admin-vehicles-tabs button {
+  background: none;
+  border: none;
+  font-size: 1.05rem;
+  color: #e09a4a;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  padding: 4px 0;
+  transition: color 0.2s, border-bottom 0.2s;
+}
+.admin-vehicles-tabs .active {
+  color: #f57c22;
+  border-bottom: 2.5px solid #f57c22;
+  font-weight: bold;
+}
+.admin-vehicles-add-btn {
+  margin-left: auto;
+  background: #f57c22;
+  color: #fff;
+  font-size: 1.03rem;
+  padding: 7px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.admin-vehicles-add-btn:hover {
+  background: #ff943c;
+}
+.admin-vehicles-table-wrap {
+  margin-top: 12px;
+  width: 100%;
+  overflow-x: auto;
+}
+.admin-vehicles-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 11px;
+  box-shadow: 0 2px 12px #f2efe8;
+  overflow: hidden;
+}
+.admin-vehicles-table th, .admin-vehicles-table td {
+  padding: 11px 13px;
+  border-bottom: 1px solid #f7e8d2;
+  text-align: left;
+}
+.admin-vehicles-table th {
+  background: #fff5ea;
+  color: #f57c22;
+  font-weight: 600;
+}
+.admin-vehicles-edit-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 7px;
+  background: #fff5ea;
+  color: #f57c22;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-right: 8px;
+  transition: background 0.18s;
+}
+.admin-vehicles-edit-btn:hover {
+  background: #f57c22;
+  color: #fff;
+}
+.admin-vehicles-del-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 7px;
+  background: #ffe3e3;
+  color: #e74c3c;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.admin-vehicles-del-btn:hover {
+  background: #ffd3d3;
+}
+.admin-vehicles-msg {
+  color: #f57c22;
+  font-size: 1.02rem;
+  margin-bottom: 10px;
+}
+.admin-vehicles-pagination {
+  display: flex;
+  gap: 7px;
+  margin: 16px 0;
+  justify-content: flex-end;
+}
+.admin-vehicles-pagination button {
+  border: none;
+  background: #fff5ea;
+  border-radius: 6px;
+  color: #f57c22;
+  font-weight: 500;
+  padding: 3px 10px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.admin-vehicles-pagination .active,
+.admin-vehicles-pagination button:hover {
+  background: #f57c22;
+  color: #fff;
+}

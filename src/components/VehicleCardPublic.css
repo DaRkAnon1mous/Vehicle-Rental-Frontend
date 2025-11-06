@@ -1,0 +1,202 @@
+.vehicle-card-public-wide {
+  display: flex;
+  align-items: flex-start;
+  background: #fff;
+  border-radius: 13px;
+  box-shadow: 0 4px 24px #e6e9f430;
+  margin-bottom: 28px;
+  overflow: hidden;
+  width: 100%;
+  min-height: 210px;
+  transition: box-shadow 0.2s;
+  border: 1.5px solid #ececec;
+  padding: 0;
+}
+
+.vehicle-card-public-wide:hover {
+  box-shadow: 0 8px 38px #b0b0e088;
+}
+
+.vehicle-card-public-img-col {
+  width: 250px;
+  min-width: 190px;
+  background: #fafbfc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1.5px solid #ececec;
+  padding: 28px 14px;
+  box-sizing: border-box;
+}
+
+.vehicle-card-public-img-col img {
+  width: 180px;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 13px;
+  background: #f6f7fa;
+  box-shadow: 0 2px 18px #0002;
+}
+
+.vehicle-card-public-details-col {
+  flex: 1;
+  padding: 32px 38px 18px 38px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.vehicle-card-public-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  gap: 22px;
+}
+
+.vehicle-card-public-title {
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: #1b2554;
+  letter-spacing: .5px;
+}
+
+.vehicle-card-public-class-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 3px;
+}
+
+.vehicle-card-public-class-label {
+  font-size: 1.04rem;
+  color: #b0b6c7;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.vehicle-card-public-class-type {
+  font-size: 1.04rem;
+  color: #88c243;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.vehicle-card-public-status {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-left: 12px;
+  padding: 3px 13px;
+  border-radius: 8px;
+  background: #e8f8e9;
+  color: #27a744;
+  letter-spacing: 0.5px;
+}
+
+.vehicle-card-public-status.not-available {
+  background: #fde7e7;
+  color: #e11d48;
+}
+
+.vehicle-card-public-pricebox {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 120px;
+  gap: 5px;
+  margin-top: 6px;
+}
+
+.vehicle-card-public-price-label {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1b1b1b;
+  margin-right: 2px;
+}
+
+.vehicle-card-public-price {
+  font-size: 2.04rem;
+  font-weight: 900;
+  color: #a020f0;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  margin-top: -2px;
+  line-height: 1;
+}
+
+.vehicle-card-public-select-btn {
+  background: #7ec94c;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 13px 38px;
+  font-size: 1.09rem;
+  font-weight: 800;
+  letter-spacing: .8px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #7ec94c2e;
+  transition: background 0.13s, transform 0.12s;
+}
+
+.vehicle-card-public-select-btn:hover {
+  background: #64a635;
+  transform: scale(1.04);
+}
+
+.vehicle-card-public-feature-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px 38px;
+  margin-bottom: 14px;
+  margin-top: 9px;
+}
+
+.vehicle-card-public-feature {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 1.11rem;
+  color: #545b6e;
+  font-weight: 700;
+  opacity: 0.86;
+}
+
+.vehicle-card-public-feature svg {
+  margin-right: 2px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .vehicle-card-public-wide {
+    flex-direction: column;
+    min-height: 0;
+  }
+  .vehicle-card-public-img-col {
+    width: 100vw;
+    border-right: none;
+    border-bottom: 1.5px solid #ececec;
+    padding: 18px 0;
+    justify-content: flex-start;
+  }
+  .vehicle-card-public-details-col {
+    padding: 18px 8vw 12px 6vw;
+    min-width: 0;
+  }
+  .vehicle-card-public-header-row {
+    flex-direction: column;
+    gap: 7px;
+    align-items: flex-start;
+  }
+  .vehicle-card-public-pricebox {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+  }
+  .vehicle-card-public-feature-row {
+    flex-wrap: wrap;
+    gap: 14px 19vw;
+  }
+}

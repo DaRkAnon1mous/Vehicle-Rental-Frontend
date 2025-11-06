@@ -1,0 +1,99 @@
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 99;
+}
+
+.modal-content {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px 0 rgba(59, 73, 250, 0.13);
+    padding: 32px 34px 20px 34px;
+    min-width: 320px;
+    max-width: 98vw;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.modal-content h3 {
+    margin-bottom: 12px;
+}
+
+.modal-content input,
+.modal-content textarea {
+    margin-bottom: 10px;
+    width: 100%;
+    border: 1px solid #d5e3f0;
+    border-radius: 12px;
+    padding: 8px 16px;
+    font-size: 1rem;
+}
+
+.modal-content textarea {
+    resize: vertical;
+}
+
+.modal-field {
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+.modal-checkbox-label {
+    display: flex;
+    align-items: center;
+    font-size: 1rem;
+    font-weight: 500;
+    gap: 10px;
+    user-select: none;
+}
+
+.modal-checkbox {
+    width: 22px;
+    height: 22px;
+    accent-color: #3b49fa;
+    margin-right: 7px;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.modal-save-btn {
+    background: #3b49fa;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.modal-save-btn:hover {
+    background: #222ad6;
+}
+
+.modal-cancel-btn {
+    background: #f0f0f8;
+    color: #333;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.modal-cancel-btn:hover {
+    background: #ffeaea;
+    color: #d80021;
+}

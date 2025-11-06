@@ -1,0 +1,106 @@
+.vehicles-page-root {
+  background: #e9e8ed;
+  min-height: 100vh;
+  padding: 0;
+}
+
+.vehicles-bar {
+  display: flex;
+  border-bottom: 3px solid #d0d3db;
+  background: #eef3fa;
+  padding: 18px 0 0 0;
+  margin-bottom: 0;
+  box-shadow: 0 2px 12px #e3e6ed33;
+}
+
+.vehicles-bar button {
+  flex: 1;
+  background: #f7fafd;
+  border: 2.5px solid #d0d3db;
+  border-bottom: none;
+  font-size: 1.13rem;
+  padding: 15px 0 12px 0;
+  cursor: pointer;
+  transition: border 0.22s, background 0.18s, color 0.22s;
+  border-radius: 13px 13px 0 0;
+  color: #4b5a6a;
+  font-weight: 600;
+  margin: 0 12px -2.5px 12px;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 10px #d0d3db10;
+}
+.vehicles-bar button.active {
+  background: #fff;
+  color: #7e22ce;
+  border-bottom: 3px solid #fff;
+  font-weight: bold;
+  box-shadow: 0 4px 18px #d0d3db18;
+}
+.vehicles-bar button:hover:not(.active) {
+  background: #e4eaf4;
+  color: #223a5e;
+  border-color: #b5bfd2;
+}
+
+/* VEHICLE TYPE FILTER BAR */
+.vehicle-type-filter-bar {
+  display: flex;
+  gap: 18px;
+  margin: 20px 0 12px 0;
+  justify-content: flex-start;
+}
+.vehicle-type-filter-btn {
+  background: #f6f8fb;
+  border: none;
+  border-radius: 14px;
+  padding: 10px 22px 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 1.07rem;
+  color: #4b5a6a;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #d0d3db10;
+  transition: background 0.17s, color 0.17s, box-shadow 0.2s;
+}
+.vehicle-type-filter-btn.active,
+.vehicle-type-filter-btn:hover {
+  background: #7e22ce;
+  color: #fff;
+  box-shadow: 0 4px 18px #d0d3db18;
+}
+.vehicle-type-filter-btn img {
+  width: 27px;
+  height: 27px;
+  filter: grayscale(0.2);
+}
+.vehicle-type-filter-btn.active img {
+  filter: brightness(2) saturate(2);
+}
+
+.vehicles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  min-height: 50vh;
+  padding: 0 2vw 2vw 2vw;
+}
+
+.vehicles-loading,
+.vehicles-empty {
+  width: 100%;
+  padding: 80px 0;
+  font-size: 1.3rem;
+  color: #7e22ce;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .vehicles-list {
+    padding: 0 0vw 2vw 0vw;
+  }
+}

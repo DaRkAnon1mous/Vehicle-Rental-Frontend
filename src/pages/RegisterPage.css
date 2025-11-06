@@ -1,0 +1,211 @@
+.register-outer {
+    min-height: 100vh;
+    width: 100vw;
+    background: linear-gradient(120deg, #f0abfc 0%, #e0e7ff 40%, #fde68a 120%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-card {
+    display: flex;
+    width: 900px;
+    height: 540px;
+    background: #fff;
+    border-radius: 32px;
+    box-shadow: 0 8px 40px 0 rgba(24, 102, 227, 0.10);
+    overflow: hidden;
+}
+
+.register-left {
+    flex: 1;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 30px;
+}
+
+.register-form-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: #22223b;
+    text-align: center;
+}
+
+.register-form {
+    width: 100%;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.register-input-group {
+    position: relative;
+}
+
+.register-input {
+    height: 45px;
+    font-size: 1rem;
+    border-radius: 30px;
+    border: 1px solid #d5e3f0;
+    padding: 0 20px;
+    transition: border 0.2s;
+}
+
+.register-input:focus {
+    border: 1.5px solid #ab13e5;
+    outline: none;
+}
+
+.register-checkbox-group {
+    margin: 8px 0 4px 0;
+    font-size: 1rem;
+    color: #444;
+    display: flex;
+    align-items: center;
+}
+
+.register-checkbox-group input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.register-blue-btn {
+    background: #ab13e5;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.register-blue-btn:hover {
+    background: #7a0bb2;
+}
+
+.register-signin-link {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.98rem;
+    color: #5a5a5a;
+}
+
+.register-link {
+    color: #ab13e5;
+    text-decoration: none;
+    margin-left: 8px;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}
+
+.register-error {
+    color: #e53935;
+    text-align: center;
+    font-size: 0.98rem;
+    margin-bottom: 8px;
+}
+
+.register-success {
+    color: #22bb33;
+    text-align: center;
+    font-size: 0.98rem;
+    margin-bottom: 8px;
+}
+
+.register-img-side {
+    flex: 1.25;
+    background: #eaeaea;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.register-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 1100px) {
+    .register-card {
+        width: 97vw;
+        height: 95vw;
+        min-height: 440px;
+        flex-direction: column-reverse;
+    }
+
+    .register-img-side {
+        height: 220px;
+    }
+
+    .register-img {
+        height: 220px;
+        object-fit: cover;
+    }
+}
+
+@media (max-width: 700px) {
+    .register-card {
+        flex-direction: column-reverse;
+        width: 100vw;
+        height: auto;
+        border-radius: 0;
+        min-height: 0;
+    }
+
+    .register-img-side {
+        min-height: 160px;
+        max-height: 220px;
+    }
+
+    .register-img {
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .register-left {
+        padding: 24px 7vw;
+    } }
+
+/* Add this at the end of your RegisterPage.css or in a new NotificationBar.css */
+.notification-bar {
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3000;
+    min-width: 240px;
+    max-width: 450px;
+    padding: 12px 28px 12px 16px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.13);
+    animation: slideDown 0.22s ease;
+  }
+  
+  @keyframes slideDown {
+    from { top: -60px; opacity: 0; }
+    to   { top: 15px; opacity: 1; }
+  }
+  .notification-bar.success { background: #e9ffea; color: #137333; border: 1px solid #b6eab7; }
+  .notification-bar.error   { background: #ffeaea; color: #bb2124; border: 1px solid #e3b6b6; }
+  .notification-bar.info    { background: #eaf1ff; color: #2243a2; border: 1px solid #b6cbe3; }
+  .notification-close {
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    margin-left: 18px;
+    cursor: pointer;
+    color: inherit;
+  }

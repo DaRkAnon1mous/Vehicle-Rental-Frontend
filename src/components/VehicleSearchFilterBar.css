@@ -1,0 +1,54 @@
+.vehicle-search-bar {
+  display: flex;
+  align-items: center;
+  padding: 8px 32px 0 32px;
+  gap: 18px;
+  background: #fff;
+  border-bottom: 2px solid #e3e6ed33;
+  margin-bottom: 10px;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 1px 8px #e3e6ed11;
+}
+.vehicle-search-bar input[type="text"] {
+  flex: 2;
+  font-size: 1.07rem;
+  padding: 9px 13px;
+  border-radius: 9px;
+  border: 1.5px solid #ddd;
+  background: #f6f8fb;
+  outline: none;
+  transition: border 0.18s;
+}
+.vehicle-search-bar input[type="text"]:focus {
+  border-color: #7e22ce;
+}
+.filter-btn {
+  margin-left: 8px;
+  background: #f7fafd;
+  border: 1px solid #d0d3db;
+  border-radius: 7px;
+  padding: 9px 18px;
+  font-weight: 600;
+  color: #7e22ce;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.filters-dropdown {
+  display: flex;
+  gap: 10px;
+  margin-left: 18px;
+}
+.filters-dropdown select,
+.filters-dropdown input[type="number"] {
+  padding: 8px 13px;
+  border-radius: 8px;
+  border: 1.5px solid #ddd;
+  font-size: 1rem;
+  background: #f6f8fb;
+  outline: none;
+  transition: border 0.18s;
+}
+.filters-dropdown select:focus,
+.filters-dropdown input[type="number"]:focus {
+  border-color: #e11d48;
+}

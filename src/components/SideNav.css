@@ -1,0 +1,51 @@
+.side-nav {
+    width: 220px;
+    min-height: 100vh;
+    background: #f5f5fa;
+    border-right: 1px solid #ddd;
+    padding-top: 32px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .side-nav-profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 38px;
+  }
+  .profile-name {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2e31d3;
+    text-align: center;
+    margin-bottom: 16px;
+  }
+  .side-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+  }
+  .side-nav li {
+    padding: 16px 24px;
+    cursor: pointer;
+    color: #333;
+    font-weight: 500;
+    transition: background 0.2s;
+  }
+  .side-nav li.active {
+    background: #e0e0ff;
+    color: #2e31d3;
+  }
+  .side-nav-logout {
+    color: #c62828;
+    font-weight: bold;
+  }
+  .side-nav li:hover {
+    background: #eef;
+  }

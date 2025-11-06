@@ -1,0 +1,38 @@
+.payment-section {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px #dde2ef33;
+    padding: 28px 22px;
+    max-width: 420px;
+    margin: 40px auto;
+    text-align: center;
+  }
+  .payment-summary {
+    font-size: 1.08em;
+    margin-bottom: 20px;
+  }
+  .payment-btn {
+    background: #3477eb;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 40px;
+    font-size: 1.15em;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background 0.15s;
+  }
+  .payment-btn:disabled {
+    background: #c2d7f6;
+    cursor: not-allowed;
+  }
+  .payment-success, .payment-failed {
+    font-size: 1.15em;
+    margin: 20px 0;
+  }
+  .payment-error {
+    color: #e33636;
+    margin-top: 14px;
+    font-size: 1.03em;
+  }

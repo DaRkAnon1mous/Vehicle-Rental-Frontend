@@ -1,0 +1,203 @@
+.modal-backdrop {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: #25155744;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1001;
+}
+
+.vehicle-details-modal-content {
+  background: #fff;
+  padding: 38px 38px 32px 38px;
+  border-radius: 32px;
+  min-width: 340px;
+  max-width: 620px;
+  width: 95vw;
+  box-shadow: 0 9px 44px #ad83ff22, 0 1.5px 8px #7e22ce44;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  animation: modalPopin 0.23s cubic-bezier(.5,1.8,.5,1) 1;
+}
+
+@keyframes modalPopin {
+  0% { transform: scale(0.9); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.vehicle-details-modal-flex {
+  display: flex;
+  gap: 32px;
+}
+
+.vehicle-details-modal-imgcol {
+  flex: 1;
+  min-width: 160px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.vehicle-details-modal-imgcol img {
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 3px 18px #7e22ce24;
+  background: #f4f3fa;
+}
+
+.vehicle-details-modal-info {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.vehicle-details-modal-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 1px;
+}
+
+.vehicle-details-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: #1b2554;
+  letter-spacing: .5px;
+}
+
+.vehicle-details-type {
+  color: #88c243;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-left: 2px;
+}
+
+.vehicle-details-desc {
+  color: #444c63;
+  font-size: 1.07rem;
+  margin-bottom: 7px;
+  font-weight: 500;
+}
+
+.vehicle-details-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 1.13rem;
+  margin-bottom: 3px;
+  color: #3b3b5b;
+  font-weight: 600;
+}
+
+.vehicle-details-price-row {
+  background: #f7f3ff;
+  border-radius: 13px;
+  padding: 8px 16px;
+  margin: 9px 0 8px 0;
+  font-weight: 800;
+  color: #a020f0;
+  font-size: 1.16rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.vehicle-details-price-label {
+  color: #ae37f6;
+  font-weight: 800;
+  font-size: 1.12rem;
+}
+.vehicle-details-price-value {
+  color: #a020f0;
+  font-weight: 900;
+  font-size: 1.18rem;
+  margin-left: 4px;
+}
+
+.text-green { color: #27a744 !important; font-weight: 800;}
+.text-red { color: #e11d48 !important; font-weight: 800;}
+
+.vehicle-details-modal-close {
+  position: absolute;
+  top: 18px;
+  right: 26px;
+  background: none;
+  border: none;
+  font-size: 2.1rem;
+  color: #e11d48;
+  cursor: pointer;
+  z-index: 2;
+  line-height: 1;
+  transition: color 0.14s;
+}
+.vehicle-details-modal-close:hover {
+  color: #7e22ce;
+}
+
+.vehicle-details-modal-book-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+  margin-bottom: 2px;
+}
+
+.vehicle-details-modal-book {
+  background: linear-gradient(90deg, #ce1567 0%, #7e22ce 100%);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 18px 0;
+  min-width: 350px;
+  width: 85%;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  box-shadow: 0 7px 28px #a020f044, 0 2px 15px #ce156722;
+  transition: background 0.13s, transform 0.12s;
+  cursor: pointer;
+  margin: 0 auto;
+  display: block;
+}
+.vehicle-details-modal-book:disabled {
+  background: #a1a1aa;
+  color: #f1f1f1;
+  cursor: not-allowed;
+  opacity: 0.77;
+}
+.vehicle-details-modal-book:hover:not(:disabled) {
+  background: linear-gradient(90deg, #7e22ce 0%, #ce1567 100%);
+  transform: scale(1.03);
+}
+
+@media (max-width: 700px) {
+  .vehicle-details-modal-content {
+    padding: 16px 2vw 16px 2vw;
+    min-width: 80vw;
+    max-width: 99vw;
+  }
+  .vehicle-details-modal-flex {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .vehicle-details-modal-imgcol img {
+    width: 96vw;
+    height: 55vw;
+    max-width: 98vw;
+    max-height: 40vw;
+  }
+  .vehicle-details-modal-book-row {
+    margin-top: 18px;
+  }
+  .vehicle-details-modal-book {
+    min-width: 0;
+    width: 100%;
+    padding: 15px 0;
+    font-size: 1.09rem;
+  }
+}
